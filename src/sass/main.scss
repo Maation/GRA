@@ -1,0 +1,30 @@
+body {
+    /* Reset domyślnych marginesów przeglądarki */
+    margin: 0;
+    padding: 0;
+
+    /* Kolor Pustki (Void) - nie czysty czarny, ale bardzo ciemny grafit */
+    background-color: #050505;
+
+    /* Centrowanie gry na środku ekranu (Pion i Poziom) */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    
+    /* Blokada scrollowania (ważne na mobile) */
+    overflow: hidden;
+
+    /* Klimatyczna czcionka w razie błędów/loadingów */
+    font-family: 'Courier New', Courier, monospace;
+    color: #00ffcc; /* Neon Cyan */
+}
+
+/* Stylizacja samego okna gry (Canvas) */
+#game-container canvas {
+    /* Subtelna neonowa poświata wokół gry - efekt "High-Tech" */
+    box-shadow: 0 0 30px rgba(0, 255, 204, 0.15);
+    border: 1px solid #1a1a1a;
+    border-radius: 4px;
+}
